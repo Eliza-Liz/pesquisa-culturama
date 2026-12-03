@@ -12,40 +12,40 @@
     <section>
         <form action="" method="get">
             <fieldset>
-                <label for="userName">Nome</label>
-                <input type="text" name="userName" required>
+                <label for="name">Nome</label>
+                <input id="name" type="text" name="userName" required>
                 <br>
                 <label for="age">Idade</label>
-                <input type="number" name="age" required min="12" max="100">
+                <input type="number" id="age" name="userAge" required min="12" max="100">
                 <br>
-                <label for="birthDate">Data de Nascimento</label>
-                <input type="date" name="birthDate">
+                <label for="date">Data de Nascimento</label>
+                <input type="date" id="date" name="birthDate">
                 <br>
                 <label for="email">Email</label>
-                <input type="email" name="email" required>
+                <input type="email" id="email" name="userEmail" required>
                 <br>
-                <label for="userPhoneNumber">Telefone</label>
-                <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD+numero sem espaço">
+                <label for="phoneNumber">Telefone</label>
+                <input type="tel" id="phoneNumber" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD+numero sem espaço">
                 <br>
-                <label for="userImage">Upload de Fotos</label>
-                <input type="file" accept="image/*" name="userImage">
+                <label for="image">Upload de Fotos</label>
+                <input type="file" id="image" accept="image/*" name="userImage">
             </fieldset>
             <fieldset>
                 <legend> Perfil</legend>
 
                 <p>Gênero</p>
 
-                <input type="radio" name="userGender" value="Feminino">
-                <label for="userGender">Feminino</label>
+                <input type="radio" id="feminino" name="userGender" value="Feminino">
+                <label for="feminino">Feminino</label>
 
-                <input type="radio" name="userGender" value="Masculino">
-                <label for="userGender">Masculino</label>
+                <input type="radio" id="masculino" name="userGender" value="Masculino">
+                <label for="masculino">Masculino</label>
 
-                <input type="radio" name="userGender" value="notInformed">
-                <label for="userGender">Prefiro não informar</label>
+                <input type="radio" id="notInformed" name="userGender" value="notInformed">
+                <label for="notInformed">Prefiro não informar</label>
 
-                <label for="maritalStatus">Estado Civil:</label>
-                <select name="maritalStatus">
+                <label for="marital">Estado Civil:</label>
+                <select id="marital" name="maritalStatus">
                     <option value="notInformed">Selecione...</option>
                     <option value="casado">Casado</option>
                     <option value="solteiro">Solteiro</option>
@@ -53,14 +53,29 @@
                     <option value="uniaoEstavel">União Estavel</option>
                 </select>
 
-                <label for="estados">Estados</label>
-                <select name="estados">
+                <label for="estadosSiglas">Estados</label>
+                <select id="estadosSiglas" name="estados" required>
                     <option value="Acre">Acre</option>
                     <option value="minasGerais">Minas Gerais</option>
                 </select>
                 
                 <label for="city">Cidade</label>
-                <input type="text" name="city">
+                <input type="text" id="city" name="userCity" autocomplete="address-level12" placeholder="Ex:..Fortaleza">
+            </fieldset>
+            <fieldset>
+                <legend>Habitos</legend>
+                <p>Redes Sociais</p>
+                <input type="checkbox" id="instagram" name="social" value="instagram">
+                <label for="instagram">Instagram</label>
+                <br>
+                <input type="checkbox" id="facebook" name="social" value="facebook">
+                <label for="facebook">Fecebook</label>
+                <br>
+                <input type="checkbox" id="linkedin" name="social" value="linkedin">
+                <label for="linkedin">Linkedin</label>
+                <br>
+                <input type="checkbox" id="x" name="social" value="x">
+                <label for="x">X</label>
             </fieldset>
             <button type="submit">Enviar</button>
         </form>
